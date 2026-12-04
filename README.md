@@ -1,35 +1,35 @@
 # `~$ whoami`
 
-I’m building a career in defensive cybersecurity with a focus on security operations. I enjoy investigating unusual activity, using evidence to understand what happened, and documenting my findings clearly.
+I’m working toward a SOC role. I like figuring out what changed on a system and checking whether I can back it up.
 
 ## `~/featured$ ls -la`
 
 ### 🦠 [Malware Analysis](https://github.com/B-Wynkoop/MalwareAnalysis)
 
-For my first malware analysis report, I ran a suspicious file in an isolated Windows VM and compared the registry before and after. I found a new startup entry and a change to a Microsoft Defender policy. Wireshark showed only local traffic during the run. The repo includes my report and the screenshots behind those findings.
+I got the file onto Windows by way of a Debian VM. I checked the hash there, moved the file to the Windows VM on a separate virtual drive, and checked the hash again. My first registry baseline didn’t save, so I did another run. RedShot showed me a new Run entry and a Defender policy change. Wireshark showed local traffic on the host-only network. I kept the screenshots I used for the report. I left the sample out of the repo.
 
 ### 🔎 [LynisLens](https://github.com/B-Wynkoop/LynisLens)
 
-A Bash script that collects Lynis warnings and hardening suggestions in one text report. After making changes, I can rerun the audit and see what still needs attention.
+I wanted to see the Lynis warnings and suggestions without scrolling through the whole audit. LynisLens saves them in one file.
 
 ### 🐧 [RefreshX](https://github.com/B-Wynkoop/RefreshX)
 
-A small Bash script that handles routine Linux updates and cleanup in one run.
+RefreshX does my usual Linux updates and cleanup in one run.
 
 ### 💼 [Web Portfolio](https://b-wynkoop.github.io/) · [Source Code](https://github.com/B-Wynkoop/B-Wynkoop.github.io)
 
-My portfolio brings together my lab writeups, the tools I’m building, and the training behind that work.
+My portfolio for lab reports and training links are on my website.
+
+## `~/in-progress$ ls`
 
 ### 🐍 [PyPer](https://github.com/B-Wynkoop/PyPer)
 
-A Python tool I’m building to track what’s configured to start automatically on a system. The goal is for it to detect the operating system, run the checks that apply to it, and save a baseline I can use to spot changes later on.
+As of today PyPer reads a Linux auth log. I want the same command to work on different operating systems, check what starts on each one, and save the results so I can compare them later.
 
 ### 🐦‍⬛ .Raven
 
-I’m building a browser tool for security triage. It can sort indicators, decode text, generate hashes, and export notes locally.
+Raven is still in development. So far it runs in the browser and handles indicator sorting, decoding, hashing, and exporting notes locally.
 
 ## `~/connections$ ls`
 
-### 🔗 [LinkedIn](https://www.linkedin.com/in/dennis-wynkoop-0ba0a3379/) ↗
-### 💻 [TryHackMe](https://tryhackme.com/p/Wynkoop) ↗
-### 💼 [Portfolio](https://b-wynkoop.github.io/) ↗
+🔗 [LinkedIn](https://www.linkedin.com/in/dennis-wynkoop-0ba0a3379/) · 💻 [TryHackMe](https://tryhackme.com/p/Wynkoop) · 💼 [Portfolio](https://b-wynkoop.github.io/)
