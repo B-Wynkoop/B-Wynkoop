@@ -1,32 +1,32 @@
-# `b-wynkoop@linux:~$`
+# `b-wynkoop@github:~$`
 
 ## `~/featured$ ls -l`
 
 ### 🦠 [Malware Analysis](https://github.com/B-Wynkoop/MalwareAnalysis)
 
-I got the file onto Windows by way of a Debian VM. I checked the hash there, moved the file to the Windows VM on a separate virtual drive, and checked the hash again. My first registry baseline didn’t save, so I did another run. RedShot showed me a new Run entry and a Defender policy change. Wireshark showed local traffic on the host-only network. I kept the screenshots I used for the report. I left the sample out of the repo.
+I found a new startup entry and a change to a Microsoft Defender policy after running a sample in an isolated Windows VM. The repo includes my report and evidence screenshots.
 
 ### 🔎 [LynisLens](https://github.com/B-Wynkoop/LynisLens)
 
-I wanted to see the Lynis warnings and suggestions without scrolling through the whole audit. LynisLens saves them in one file.
+A Bash script that saves Lynis warnings and hardening suggestions in one file.
 
 ### 🐧 [RefreshX](https://github.com/B-Wynkoop/RefreshX)
 
-RefreshX does my usual Linux updates and cleanup in one run.
+A Bash script that runs my regular Linux updates and cleanup in one go.
 
 ### 💼 [Web Portfolio](https://b-wynkoop.github.io/) · [Source Code](https://github.com/B-Wynkoop/B-Wynkoop.github.io)
 
-My portfolio for lab reports and training links are on my website.
+My cybersecurity lab writeups and training links.
 
 ## `~/in-progress$ ls -la`
 
 ### 🐍 [PyPer](https://github.com/B-Wynkoop/PyPer)
 
-As of today PyPer reads a Linux auth log. I want the same command to work on different operating systems, check what starts on each one, and save the results so I can compare them later.
+PyPer counts password logins on Linux. I’m building toward startup checks that save a baseline for each supported OS.
 
 ### 🐦‍⬛ .Raven
 
-Raven is still in development. So far it runs in the browser and handles indicator sorting, decoding, hashing, and exporting notes locally.
+A browser tool for sorting indicators, decoding text, generating hashes, and exporting notes locally.
 
 ## `~/connections$ ls`
 
