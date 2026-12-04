@@ -26,4 +26,6 @@ I’m building a browser tool for security triage. It can sort indicators, decod
 
 ## `~/connections$ ls`
 
-🔗 [LinkedIn](https://www.linkedin.com/in/dennis-wynkoop-0ba0a3379/) · 💻 [TryHackMe](https://tryhackme.com/p/Wynkoop) · 💼 [Portfolio](https://b-wynkoop.github.io/)
+### 🔗 [LinkedIn](https://www.linkedin.com/in/dennis-wynkoop-0ba0a3379/) ↗
+### 💻 [TryHackMe](https://tryhackme.com/p/Wynkoop) ↗
+### 💼 [Portfolio](https://b-wynkoop.github.io/) ↗
