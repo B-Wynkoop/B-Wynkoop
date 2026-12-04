@@ -1,6 +1,6 @@
 # `~$ whoami`
 
-I’m Dennis Wynkoop. I’m building hands-on experience in defensive cybersecurity through labs and projects of my own. I like figuring out what changed on a system, checking what the evidence supports, and documenting it so someone else can follow my work.
+I’m building a career in defensive cybersecurity with a focus on security operations. I enjoy investigating unusual activity, using evidence to understand what happened, and documenting my findings clearly.
 
 ## `~/featured$ ls -la`
 
@@ -22,7 +22,7 @@ My portfolio brings together my lab writeups, the tools I’m building, and the 
 
 ### 🐦‍⬛ .Raven
 
-I’m building a browser tool for security triage. It can sort indicators, decode text, generate hashes, and export notes locally. Optional lookups are separate and send the queried value to the lookup provider.
+I’m building a browser tool for security triage. It can sort indicators, decode text, generate hashes, and export notes locally.
 
 ## `~/connections$ ls`
 
