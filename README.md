@@ -20,6 +20,10 @@ A small Bash script that handles routine Linux updates and cleanup in one run.
 
 My portfolio brings together my lab writeups, the tools I’m building, and the training behind that work.
 
+### 🐍 [PyPer](https://github.com/B-Wynkoop/PyPer)
+
+A Python tool I’m building to track what’s configured to start automatically on a system. The goal is for it to detect the operating system, run the checks that apply to it, and save a baseline I can use to spot changes later on.
+
 ### 🐦‍⬛ .Raven
 
 I’m building a browser tool for security triage. It can sort indicators, decode text, generate hashes, and export notes locally.
