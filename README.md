@@ -26,7 +26,7 @@
 
 ### 🐦‍⬛ .Raven
 
-"A browser tool for sorting indicators, decoding text, generating hashes, and exporting notes locally."
+"A local running AI trained specifically for assisting a SOC analysts workflow."
 
 ## `~/connections$ ls`
 
