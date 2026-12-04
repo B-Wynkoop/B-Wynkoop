@@ -1,8 +1,6 @@
-# `~$ whoami`
+# `b-wynkoop@linux:~$`
 
-I’m working toward a SOC role. I like figuring out what changed on a system and checking whether I can back it up.
-
-## `~/featured$ ls -la`
+## `~/featured$ ls -l`
 
 ### 🦠 [Malware Analysis](https://github.com/B-Wynkoop/MalwareAnalysis)
 
@@ -20,7 +18,7 @@ RefreshX does my usual Linux updates and cleanup in one run.
 
 My portfolio for lab reports and training links are on my website.
 
-## `~/in-progress$ ls`
+## `~/in-progress$ ls -la`
 
 ### 🐍 [PyPer](https://github.com/B-Wynkoop/PyPer)
 
