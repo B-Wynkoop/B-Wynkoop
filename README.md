@@ -4,7 +4,7 @@
 
 ### 🦠 [Malware Analysis](https://github.com/B-Wynkoop/MalwareAnalysis)
 
-"I found a new startup entry and a change to a Microsoft Defender policy after running a sample in an isolated Windows VM. The repo includes my report and evidence screenshots."
+"This repo includes my analyzed reports and evidence of different malware samples."
 
 ### 🔎 [LynisLens](https://github.com/B-Wynkoop/LynisLens)
 
