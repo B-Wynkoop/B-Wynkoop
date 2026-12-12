@@ -16,7 +16,7 @@
 
 ### 💼 [Web Portfolio](https://b-wynkoop.github.io/) · [Source Code](https://github.com/B-Wynkoop/B-Wynkoop.github.io)
 
-"I use my portfolio to share my cybersecurity lab writeups and link to the training I’ve used along the way."
+"I use my portfolio to share my ongoing cybersecurity work and links to trainings I’ve used along the way."
 
 ## `~/in-progress$ ls -la`
 
