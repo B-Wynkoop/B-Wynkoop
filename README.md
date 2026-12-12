@@ -30,4 +30,4 @@
 
 ## `~/connections$ ls`
 
-🔗 [LinkedIn](https://www.linkedin.com/in/denniswynkoop/) · 💻 [TryHackMe](https://tryhackme.com/p/Wynkoop) · 💼 [Portfolio](https://b-wynkoop.github.io/)
+## 🔗 [LinkedIn](https://www.linkedin.com/in/denniswynkoop/) · 💻 [TryHackMe](https://tryhackme.com/p/Wynkoop) · 💼 [Portfolio](https://b-wynkoop.github.io/)
