@@ -22,7 +22,7 @@
 
 ### 🐍 [PyPer](https://github.com/B-Wynkoop/PyPer)
 
-"PyPer reads Linux authentication logs and counts password logins. I’m working on adding startup checks for multiple operating systems. The goal is to save a baseline of what’s set to start automatically so I can compare it with a later scan and see what changed but with greater functionality."
+"PyPer (Python-Persistence) reads Linux authentication logs and counts password logins. I’m working on adding startup checks for multiple operating systems. The goal is to save a baseline of what’s set to start automatically so I can compare it with a later scan and see what changed but with greater functionality."
 
 ### 🐦‍⬛ .Raven
 
